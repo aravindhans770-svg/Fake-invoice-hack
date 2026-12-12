@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Invoice Hack — Awareness Demo</title>
+<style>
+:root{font-family:Arial,sans-serif;color:#182230;background:#f3f6fa}
+body{margin:0;padding:24px}.wrap{max-width:850px;margin:auto}
+header,.card{background:white;border:1px solid #dce3ec;border-radius:14px;padding:22px;margin:16px 0}
+header{background:#14243a;color:white}
+.tag{display:inline-block;background:#ffe7b0;color:#694500;padding:5px 9px;border-radius:20px;font-weight:bold;font-size:12px}
+h1{margin:10px 0 4px}h2{margin-top:0}.muted{color:#607086}
+.mail{background:#f7f9fc;border:1px solid #dce3ec;padding:16px;border-radius:10px}
+.warning{background:#fff4e5;border-left:5px solid #e39a24;padding:12px;margin:12px 0}
+label{display:block;margin:12px 0 5px;font-weight:bold}
+input{box-sizing:border-box;width:100%;padding:11px;border:1px solid #b8c4d3;border-radius:8px}
+button{background:#1459a6;color:white;border:0;border-radius:8px;padding:11px 16px;font-weight:bold;cursor:pointer;margin-top:12px}
+button:hover{background:#0d417c}
+#result{margin-top:14px;padding:12px;border-radius:8px;background:#e8f5ec;display:none}
+footer{font-size:13px;color:#607086;text-align:center;margin:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<span class="tag">CYBERSECURITY MINI PROJECT</span>
+<h1>The Fake Invoice Hack</h1>
+<div>Phishing and malware awareness — safe classroom simulation</div>
+</header>
+
+<section class="card">
+<h2>Phase 1 — Inspect the sample invoice message</h2>
+<div class="mail">
+<p><b>From:</b> billing-example@unknown-mail.test</p>
+<p><b>Subject:</b> Urgent: Invoice payment required</p>
+<p>Hello Customer,</p>
+<p>Your invoice is attached. Open it immediately to avoid account suspension.</p>
+<p>Regards,<br>Billing Team</p>
+</div>
+<div class="warning"><b>Warning signs:</b> generic greeting, urgency/threat, unfamiliar sender, and an unexpected attachment. Do not open unexpected attachments.</div>
+<p class="muted">Training question: What would you verify before opening an invoice? Check the sender using a known, trusted contact method and confirm that you expected the invoice.</p>
+</section>
+
+<section class="card">
+<h2>Phishing-page awareness example</h2>
+<p>This form looks like a login form for training purposes. It is deliberately disabled from submitting or storing credentials.</p>
+<form id="trainingForm">
+<label for="email">Example email (optional)</label>
+<input id="email" type="text" autocomplete="off" placeholder="example@example.test">
+<label for="password">Password field (leave empty)</label>
+<input id="password" type="password" autocomplete="off" placeholder="Never enter a real password">
+<button type="submit">Show safe simulation result</button>
+</form>
+<div id="result" role="status"><b>Simulation complete.</b> No password was collected, saved, or transmitted. On a real suspicious page, close it and report it to your IT/security team.</div>
+</section>
+
+<section class="card">
+<h2>Phase 2 — What the command line can show</h2>
+<ul>
+<li>Network configuration: IP address and adapter details.</li>
+<li>Listening ports: services waiting for network connections.</li>
+<li>Connection information: active or known network endpoints.</li>
+</ul>
+<p class="muted">Use only the safe commands listed in the project README on your own device.</p>
+</section>
+
+<section class="card">
+<h2>Phase 3 — Defender checklist</h2>
+<ul>
+<li>Do not open unexpected attachments or links.</li>
+<li>Show file extensions in File Explorer.</li>
+<li>Verify the website address before signing in.</li>
+<li>Use multi-factor authentication (MFA).</li>
+<li>Report suspicious messages and delete them according to your organization's process.</li>
+</ul>
+</section>
+<footer>Educational demonstration only • Works locally • No network requests • No credential collection</footer>
+</div>
+<script>
+document.getElementById('trainingForm').addEventListener('submit', function(event){
+  event.preventDefault();
+  document.getElementById('result').style.display='block';
+  document.getElementById('password').value='';
+});
+</script>
+</body>
+</html>
